@@ -41,7 +41,9 @@ Four Bayesian sampling chains generate **100,000 retained draws** to explore unc
 
 ### 04 / Chief of Staff — AI-native working practices
 
-A reusable coordinator skill for deciding when to delegate, preserving context in structured handoffs, and requiring evidence before accepting results. Includes a dependency-free Python handoff validator, a synthetic example and ten locally passing unit tests.
+[![Handoff tests](https://github.com/TWS07-gif/chief-of-staff/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/TWS07-gif/chief-of-staff/actions/workflows/validate.yml)
+
+A reusable coordinator skill for deciding when to delegate, preserving context in structured handoffs, and requiring evidence before accepting results. Includes a dependency-free Python handoff validator, a synthetic example and ten unit tests passing locally and in GitHub Actions.
 
 This is a concrete workflow and validation example, not a claim of benchmarked multi-agent performance. Its focus is reliable collaboration rather than agent complexity.
 

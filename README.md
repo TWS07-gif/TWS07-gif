@@ -39,6 +39,14 @@ Four Bayesian sampling chains generate **100,000 retained draws** to explore unc
 [Model](https://github.com/TWS07-gif/green-hydrogen-monte-carlo) · [Notebook](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/hydrogen_monte_carlo.ipynb) · [Assumptions](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/MODEL_NOTES.md)
 
 
+### 04 / Chief of Staff — AI-native working practices
+
+A reusable coordinator skill for deciding when to delegate, preserving context in structured handoffs, and requiring evidence before accepting results. Includes a dependency-free Python handoff validator, a synthetic example and ten locally passing unit tests.
+
+This is a concrete workflow and validation example, not a claim of benchmarked multi-agent performance. Its focus is reliable collaboration rather than agent complexity.
+
+[Project](https://github.com/TWS07-gif/chief-of-staff) · [Handoff example](https://github.com/TWS07-gif/chief-of-staff/blob/main/examples/handoff.json) · [Test suite](https://github.com/TWS07-gif/chief-of-staff/blob/main/test_validate_handoff.py)
+
 ---
 
 ## Approach

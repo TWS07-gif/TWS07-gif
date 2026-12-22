@@ -32,9 +32,9 @@ I compared fly-derived weights against conventional recurrent models and a match
 
 ### 03 / Teesside — modelling infrastructure under uncertainty
 
-An exploratory financial model of a proposed green-hydrogen deployment connected with my 2026 International Economics Olympiad project.
+I built the original Monte Carlo model in the **24-hour timed case-study final at the International Economics Olympiad in Shenzhen (2026)**, then revisited its assumptions after the competition and presented the proposal to the Conservative Party's shadow energy lead.
 
-Four Bayesian sampling chains generate **100,000 retained draws** to explore uncertainty in an illustrative 15-year cashflow. The work distinguishes simulation convergence from economic validity and documents the gap between the simplified scenario and the actual UK hydrogen agreement.
+The revised version uses four Bayesian sampling chains with **100,000 retained draws**, with a documented comparison against the earlier model. It separates simulation convergence from economic validity and identifies unresolved policy and energy-unit assumptions.
 
 [Model](https://github.com/TWS07-gif/green-hydrogen-monte-carlo) · [Notebook](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/hydrogen_monte_carlo.ipynb) · [Assumptions](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/MODEL_NOTES.md)
 

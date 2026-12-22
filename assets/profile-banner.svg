@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Thomas Sturgeon — Economics, applied AI, experimental software</title>
+<title id="title">TWS07-gif — Economics, applied AI, experimental software</title>
 <desc id="desc">A professional navy banner with a teal network and chart motif.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c2c"/><stop offset="1" stop-color="#17303b"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#85c7ce" stroke-opacity=".13" stroke-width="1"/></pattern><linearGradient id="signal" x1="0" x2="1"><stop stop-color="#538996"/><stop offset="1" stop-color="#6de2d0"/></linearGradient></defs>
 <rect width="1200" height="280" rx="16" fill="url(#bg)"/><path d="M730 0H1200V280H660Z" fill="url(#grid)" opacity=".85"/>
@@ -8,5 +8,5 @@
 </g><g fill="#17303b" stroke="#7dcdc7" stroke-width="2" opacity=".85"><circle cx="760" cy="216" r="5"/><circle cx="842" cy="139" r="5"/><circle cx="932" cy="168" r="5"/><circle cx="1004" cy="72" r="5"/><circle cx="1115" cy="104" r="5"/><circle cx="1172" cy="50" r="5"/><circle cx="906" cy="65" r="5"/><circle cx="1044" cy="229" r="5"/></g>
 <path d="M764 231C822 231 858 208 905 210S982 198 1013 163 1064 149 1091 150 1138 117 1172 117" fill="none" stroke="url(#signal)" stroke-width="3" opacity=".8"/>
 <rect x="48" y="50" width="48" height="4" rx="2" fill="#6de2d0"/>
-<g font-family="Arial, Helvetica, sans-serif"><text x="48" y="99" font-size="17" font-weight="700" letter-spacing="3" fill="#81d9d2">INDEPENDENT PROJECTS &amp; RESEARCH</text><text x="45" y="166" font-size="61" font-weight="700" fill="#f4f8fb" letter-spacing="-1.7">Thomas Sturgeon</text><text x="49" y="209" font-size="23" fill="#b9d1d6">Economics · Applied AI · Experimental software</text></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="48" y="99" font-size="17" font-weight="700" letter-spacing="3" fill="#81d9d2">INDEPENDENT PROJECTS &amp; RESEARCH</text><text x="45" y="166" font-size="61" font-weight="700" fill="#f4f8fb" letter-spacing="-1.7">TWS07-gif</text><text x="49" y="209" font-size="23" fill="#b9d1d6">Economics · Applied AI · Experimental software</text></g>
 </svg>

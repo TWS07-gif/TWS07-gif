@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" alt="Thomas Sturgeon — Economics, applied AI and experimental software" width="100%">
+<img src="assets/profile-banner.svg" alt="TWS07-gif — Economics, applied AI and experimental software" width="100%">
 
 I investigate practical questions at the intersection of economics and technology. I turn hypotheses into experiments, compare alternatives, and document what the evidence actually supports.
 

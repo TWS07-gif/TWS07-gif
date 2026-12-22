@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" alt="Thomas Sturgeon — Economics, applied AI and experimental software" width="100%">
+<img src="assets/profile-banner.svg" alt="TWS07-gif — Economics, applied AI and experimental software" width="100%">
 
 # Selected technical work
 

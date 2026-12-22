@@ -8,7 +8,17 @@ I investigate practical questions at the intersection of economics and technolog
 
 ## Selected work
 
-### 01 / Fly Test — learning from a fruit-fly connectome
+### 01 / Myelinated Memory — reliability and retrieval performance
+
+Contributed to a collaborative, source-available memory engine for AI agents. Three merged pull requests under my GitHub account document work on data integrity, failure recovery and retrieval at scale.
+
+- [Preserve distinct facts, prevent stale writes and handle malformed MCP input](https://github.com/MYLIN8/myelinated-memory-v1/pull/2) — documented regression checks for previously reproduced failures.
+- [Roll back failed writes and validate saved memory snapshots](https://github.com/MYLIN8/myelinated-memory-v1/pull/3).
+- [Index BM25 retrieval and extend scale benchmarks to 100,000 memories](https://github.com/MYLIN8/myelinated-memory-v1/pull/4).
+
+[Collaborative project](https://github.com/MYLIN8/myelinated-memory-v1) · [Merged contributions](https://github.com/MYLIN8/myelinated-memory-v1/pulls?q=is%3Apr+is%3Amerged+author%3ATWS07-gif)
+
+### 02 / Fly Test — learning from a fruit-fly connectome
 
 **Question:** Can biological neural wiring give a learning system an advantage when recovering a simulated gripper from slip?
 
@@ -20,7 +30,7 @@ I compared fly-derived weights against conventional recurrent models and a match
 
 [Project](https://github.com/TWS07-gif/fly-brain--rev-eng-training) · [Experimental protocol](https://github.com/TWS07-gif/fly-brain--rev-eng-training/blob/main/experiments/tactile/closed-loop/protocol.txt) · [Results](https://github.com/TWS07-gif/fly-brain--rev-eng-training/tree/main/experiments/tactile/closed-loop/results)
 
-### 02 / Teesside — modelling infrastructure under uncertainty
+### 03 / Teesside — modelling infrastructure under uncertainty
 
 An exploratory financial model of a proposed green-hydrogen deployment connected with my 2026 International Economics Olympiad project.
 
@@ -28,13 +38,6 @@ Four Bayesian sampling chains generate **100,000 retained draws** to explore unc
 
 [Model](https://github.com/TWS07-gif/green-hydrogen-monte-carlo) · [Notebook](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/hydrogen_monte_carlo.ipynb) · [Assumptions](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/MODEL_NOTES.md)
 
-### 03 / Chief of Staff — structuring AI workflows
-
-A concise specification for specialist delegation, shared project state and evidence-based review. It explores when coordinating agents adds value and when coordination itself becomes overhead.
-
-This is a workflow design, not a benchmarked runtime.
-
-[Project](https://github.com/TWS07-gif/chief-of-staff) · [Skill definition](https://github.com/TWS07-gif/chief-of-staff/blob/main/SKILL.md)
 
 ---
 

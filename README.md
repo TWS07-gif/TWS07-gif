@@ -1,1 +1,49 @@
-# TWS07-gif-Portfolio-
+<img src="assets/profile-banner.svg" alt="Thomas Sturgeon — Economics, applied AI and experimental software" width="100%">
+
+I investigate practical questions at the intersection of economics and technology. I turn hypotheses into experiments, compare alternatives, and document what the evidence actually supports.
+
+[LinkedIn](https://www.linkedin.com/in/thomas-sturgeon07) · [Public repositories](https://github.com/TWS07-gif?tab=repositories)
+
+---
+
+## Selected work
+
+### 01 / Fly Test — learning from a fruit-fly connectome
+
+**Question:** Can biological neural wiring give a learning system an advantage when recovering a simulated gripper from slip?
+
+I compared fly-derived weights against conventional recurrent models and a matched random-weight control. The closed-loop study contains **120 model fits** across four data sizes and ten seeds.
+
+![Recorded mean fast recovery rates for three controllers](https://raw.githubusercontent.com/TWS07-gif/fly-brain--rev-eng-training/main/experiments/tactile/closed-loop/results/fast-recovery.svg)
+
+**Finding:** no demonstrated low-data advantage. The controls and negative result are more informative than an unsupported success claim.
+
+[Project](https://github.com/TWS07-gif/fly-brain--rev-eng-training) · [Experimental protocol](https://github.com/TWS07-gif/fly-brain--rev-eng-training/blob/main/experiments/tactile/closed-loop/protocol.txt) · [Results](https://github.com/TWS07-gif/fly-brain--rev-eng-training/tree/main/experiments/tactile/closed-loop/results)
+
+### 02 / Teesside — modelling infrastructure under uncertainty
+
+An exploratory financial model of a proposed green-hydrogen deployment connected with my 2026 International Economics Olympiad project.
+
+Four Bayesian sampling chains generate **100,000 retained draws** to explore uncertainty in an illustrative 15-year cashflow. The work distinguishes simulation convergence from economic validity and documents the gap between the simplified scenario and the actual UK hydrogen agreement.
+
+[Model](https://github.com/TWS07-gif/green-hydrogen-monte-carlo) · [Notebook](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/hydrogen_monte_carlo.ipynb) · [Assumptions](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/MODEL_NOTES.md)
+
+### 03 / Chief of Staff — structuring AI workflows
+
+A concise specification for specialist delegation, shared project state and evidence-based review. It explores when coordinating agents adds value and when coordination itself becomes overhead.
+
+This is a workflow design, not a benchmarked runtime.
+
+[Project](https://github.com/TWS07-gif/chief-of-staff) · [Skill definition](https://github.com/TWS07-gif/chief-of-staff/blob/main/SKILL.md)
+
+---
+
+## Approach
+
+| Identify | Test | Explain |
+| --- | --- | --- |
+| Define a meaningful question and the strongest alternative. | Build a reproducible comparison with explicit assumptions and controls. | Report the result, uncertainty and what would change my mind. |
+
+**Tools explored:** Python · NumPy · PyTorch · Jupyter · Matplotlib · Git
+
+I am particularly interested in economic decision-making, experimental AI, and building useful technology with defensible evidence.

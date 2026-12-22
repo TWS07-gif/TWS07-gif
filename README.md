@@ -1,12 +1,25 @@
 <img src="assets/profile-banner.svg" alt="Thomas Sturgeon — Economics, applied AI and experimental software" width="100%">
 
-I investigate practical questions at the intersection of economics and technology. I turn hypotheses into experiments, compare alternatives, and document what the evidence actually supports.
+# Selected technical work
+
+I investigate practical questions at the intersection of economics and technology. My work combines collaborative engineering, controlled experiments, quantitative economic modelling and AI-native workflows.
 
 [LinkedIn](https://www.linkedin.com/in/thomas-sturgeon07) · [Public repositories](https://github.com/TWS07-gif?tab=repositories)
 
 ---
 
-## Selected work
+## Projects at a glance
+
+| Project | Proof of work |
+| --- | --- |
+| **[Myelinated Memory](https://github.com/MYLIN8/myelinated-memory-v1)** | Three merged reliability and performance contributions. |
+| **[Fly Test](https://github.com/TWS07-gif/fly-brain--rev-eng-training)** | 120 closed-loop model fits; matched baselines and a documented negative result. |
+| **[Teesside Hydrogen](https://github.com/TWS07-gif/green-hydrogen-monte-carlo)** | IEO Shenzhen 24-hour final, subsequent model corrections, 23 passing V3 tests. |
+| **[Chief of Staff](https://github.com/TWS07-gif/chief-of-staff)** | Reusable agent workflow, validator and ten passing tests. |
+
+---
+
+## Project details
 
 ### 01 / Myelinated Memory — reliability and retrieval performance
 
@@ -32,9 +45,11 @@ I compared fly-derived weights against conventional recurrent models and a match
 
 ### 03 / Teesside — modelling infrastructure under uncertainty
 
+[![V3 contract tests](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/actions/workflows/v3-tests.yml/badge.svg?branch=main)](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/actions/workflows/v3-tests.yml)
+
 I built the original Monte Carlo model in the **24-hour timed case-study final at the International Economics Olympiad in Shenzhen (2026)**, then revisited its assumptions after the competition and presented the proposal to the Conservative Party's shadow energy lead.
 
-The revised version uses four Bayesian sampling chains with **100,000 retained draws**, with a documented comparison against the earlier model. It separates simulation convergence from economic validity. A separately versioned **V3** now implements the HAR1 core Difference Amount using hydrogen HHV, with 23 passing local tests and a transparent sensitivity comparison; the result is illustrative, not a fiscal forecast.
+The revised version uses four Bayesian sampling chains with **100,000 retained draws**, with a documented comparison against the earlier model. It separates simulation convergence from economic validity. A separately versioned **V3** now implements the HAR1 core Difference Amount using hydrogen HHV, with 23 tests passing locally and in GitHub Actions and a transparent sensitivity comparison; the result is illustrative, not a fiscal forecast.
 
 [Model](https://github.com/TWS07-gif/green-hydrogen-monte-carlo) · [Notebook](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/hydrogen_monte_carlo.ipynb) · [Assumptions](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/blob/main/MODEL_NOTES.md) · [V3 contract model and results](https://github.com/TWS07-gif/green-hydrogen-monte-carlo/tree/main/v3)
 
